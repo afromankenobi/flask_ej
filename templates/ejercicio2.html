@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <h1>Nombres</h1>
+
+    <form method="POST">
+        Nombre 1: <input type="text" name="n1"><br>
+        Nombre 2: <input type="text" name="n2"><br>
+        Nombre 3: <input type="text" name="n3"><br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    {% if mayor %}
+        <p>Nombre más largo: {{ mayor }}</p>
+        <p>Cantidad de caracteres: {{ largo }}</p>
+    {% endif %}
+</body>
+</html>
